@@ -1,0 +1,261 @@
+.details-container{
+
+    padding:20px;
+
+}
+
+
+
+.details-card{
+
+    background:white;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    display:flex;
+
+    max-width:1000px;
+
+    margin:auto;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.08);
+
+}
+
+
+
+.details-image{
+
+    width:40%;
+
+    min-height:420px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:120px;
+
+    background:#eff6ff;
+
+}
+
+
+
+
+
+.details-content{
+
+    padding:40px;
+
+    flex:1;
+
+}
+
+
+
+.details-content h1{
+
+    font-size:38px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+
+
+.badges{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.badges span{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    background:#dbeafe;
+
+    color:#1d4ed8;
+
+    padding:8px 15px;
+
+    border-radius:20px;
+
+}
+
+
+
+.available-badge{
+
+    background:#dcfce7 !important;
+
+    color:#166534 !important;
+
+}
+
+
+
+
+
+.description{
+
+    color:#64748b;
+
+    font-size:17px;
+
+    line-height:1.6;
+
+}
+
+
+
+
+
+.info-box{
+
+    display:flex;
+
+    gap:30px;
+
+    margin-top:30px;
+
+}
+
+
+
+
+
+.info-box div{
+
+    display:flex;
+
+    gap:12px;
+
+    align-items:center;
+
+}
+
+
+
+.info-box svg{
+
+    color:#2563eb;
+
+    font-size:25px;
+
+}
+
+
+
+.info-box p{
+
+    display:flex;
+
+    flex-direction:column;
+
+    margin:0;
+
+    color:#64748b;
+
+}
+
+
+
+.info-box strong{
+
+    color:#0f172a;
+
+}
+
+
+
+
+
+.borrow-btn{
+
+
+    margin-top:35px;
+
+    width:100%;
+
+    border:none;
+
+    padding:15px;
+
+    border-radius:14px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+
+}
+
+
+
+.borrow-btn:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-3px);
+
+}
+
+
+
+
+
+@media(max-width:768px){
+
+
+.details-card{
+
+    flex-direction:column;
+
+}
+
+
+
+.details-image{
+
+    width:100%;
+
+}
+
+
+
+.details-content{
+
+    padding:25px;
+
+}
+
+
+
+}

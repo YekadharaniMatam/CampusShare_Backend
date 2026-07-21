@@ -120,6 +120,41 @@ public class BorrowRequestServiceImpl implements BorrowRequestService {
     }
 
     @Override
+public List<BorrowRequestResponseDTO> getBorrowHistory(
+        String email) {
+
+
+    User borrower = userRepository.findByEmail(email)
+            .orElseThrow(() ->
+                    new RuntimeException("User not found"));
+
+
+    return borrowRequestRepository
+            .findByBorrowerAndStatus(
+                    borrower,
+                    RequestStatus.RETURNED
+            )
+            .stream()
+            .map(this::convertToDTO)
+            .toList();
+
+}
+@Override
+public List<BorrowRequestResponseDTO> getReceivedRequests(
+        String ownerEmail) {
+
+    User owner = userRepository.findByEmail(ownerEmail)
+            .orElseThrow(() ->
+                    new RuntimeException("User not found"));
+
+    return borrowRequestRepository
+            .findByItemOwner(owner)
+            .stream()
+            .map(this::convertToDTO)
+            .toList();
+
+}
+    @Override
     public BorrowRequestResponseDTO returnItem(Long requestId) {
 
         BorrowRequest request =

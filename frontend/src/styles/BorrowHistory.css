@@ -1,0 +1,182 @@
+.history-page{
+
+    padding:10px;
+
+}
+
+
+
+.page-header{
+
+    margin-bottom:30px;
+
+}
+
+
+
+.page-header h1{
+
+    font-size:32px;
+
+}
+
+
+
+.page-header p{
+
+    color:#64748b;
+
+}
+
+
+
+
+
+.history-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+}
+
+
+
+
+
+.history-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    display:flex;
+
+    gap:20px;
+
+    align-items:center;
+
+    box-shadow:
+
+    0 10px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+
+
+.history-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+
+
+
+
+.history-icon{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#dbeafe;
+
+    color:#2563eb;
+
+    font-size:25px;
+
+}
+
+
+
+
+
+.history-content h2{
+
+    margin:0 0 15px;
+
+    color:#1e293b;
+
+}
+
+
+
+
+
+.history-status{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:#166534;
+
+    background:#dcfce7;
+
+    padding:7px 14px;
+
+    border-radius:20px;
+
+    width:max-content;
+
+    font-weight:600;
+
+}
+
+
+
+
+
+.history-date{
+
+    margin-top:15px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:#64748b;
+
+}
+
+
+
+
+
+.empty-history{
+
+    text-align:center;
+
+    margin-top:80px;
+
+    color:#64748b;
+
+}
+
+
+
+.empty-history svg{
+
+    font-size:60px;
+
+}

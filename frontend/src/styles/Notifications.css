@@ -1,0 +1,161 @@
+.notification-page{
+
+    padding:10px;
+
+}
+
+
+
+
+.page-header{
+
+    margin-bottom:30px;
+
+}
+
+
+
+.page-header h1{
+
+    font-size:32px;
+
+}
+
+
+
+
+.page-header p{
+
+    color:#64748b;
+
+}
+
+
+
+
+
+.notification-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+
+
+
+
+.notification-card{
+
+    background:white;
+
+    padding:22px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    gap:20px;
+
+    align-items:center;
+
+    box-shadow:
+
+    0 8px 25px rgba(0,0,0,.08);
+
+
+    transition:.3s;
+
+}
+
+
+
+
+.notification-card:hover{
+
+    transform:translateX(5px);
+
+}
+
+
+
+
+.notification-icon{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#dbeafe;
+
+    color:#2563eb;
+
+    font-size:22px;
+
+}
+
+
+
+
+
+.notification-content h3{
+
+    margin:0;
+
+    color:#1e293b;
+
+}
+
+
+
+
+
+.notification-content p{
+
+    margin:8px 0;
+
+    color:#475569;
+
+}
+
+
+
+
+.notification-content small{
+
+    color:#94a3b8;
+
+}
+
+
+
+
+
+.empty-notification{
+
+    text-align:center;
+
+    margin-top:80px;
+
+    color:#64748b;
+
+}
+
+
+
+.empty-notification svg{
+
+    font-size:60px;
+
+}

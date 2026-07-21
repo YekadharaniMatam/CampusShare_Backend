@@ -1,3 +1,17 @@
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Spring Boot
+target/
+
+# IDE
+.idea/
+.vscode/
+
+# Environment
+.env
+
 HELP.md
 target/
 .mvn/wrapper/maven-wrapper.jar

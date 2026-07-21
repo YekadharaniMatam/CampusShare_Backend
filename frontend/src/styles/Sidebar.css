@@ -1,0 +1,123 @@
+.sidebar{
+
+    width:270px;
+    min-height:100vh;
+
+    background:#0f172a;
+
+    color:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    padding:28px 20px;
+
+    position:sticky;
+
+    top:0;
+
+}
+
+
+.sidebar-logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:40px;
+
+}
+
+
+.logo-icon{
+
+    font-size:40px;
+
+    color:#3b82f6;
+
+}
+
+
+.sidebar-logo h3{
+
+    margin:0;
+
+    font-size:22px;
+
+    font-weight:700;
+
+}
+
+
+.sidebar-logo span{
+
+    color:#94a3b8;
+
+    font-size:13px;
+
+}
+
+
+
+.menu{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+
+.menu-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    text-decoration:none;
+
+    color:#cbd5e1;
+
+    padding:14px 18px;
+
+    border-radius:14px;
+
+    transition:0.3s;
+
+    font-weight:500;
+
+}
+
+
+.menu-item:hover{
+
+    background:#1e293b;
+
+    color:white;
+
+    transform:translateX(6px);
+
+}
+
+
+.menu-item.active{
+
+    background:linear-gradient(
+        90deg,
+        #2563eb,
+        #3b82f6
+    );
+
+    color:white;
+
+    box-shadow:0 8px 20px rgba(37,99,235,.35);
+
+}

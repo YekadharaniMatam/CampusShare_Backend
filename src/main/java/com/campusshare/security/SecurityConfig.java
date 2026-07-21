@@ -32,19 +32,8 @@ public class SecurityConfig {
 
                 .authorizeHttpRequests(auth -> auth
 
-                        // Public APIs
-                        .requestMatchers(
-                                "/api/auth/**"
-                        ).permitAll()
+                        .requestMatchers("/api/auth/**").permitAll()
 
-                        // Protected APIs
-                        // .requestMatchers(
-                        //         "/api/user/**",
-                        //         "/api/items/**",
-                        //         "/api/requests/**"
-                        // ).authenticated()
-
-                        // Everything else
                         .anyRequest().authenticated()
                 )
 
@@ -70,7 +59,5 @@ public class SecurityConfig {
             throws Exception {
 
         return configuration.getAuthenticationManager();
-
     }
-
 }

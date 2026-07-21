@@ -51,6 +51,18 @@ public class BorrowRequestController {
 
     }
 
+    @GetMapping("/received")
+public ResponseEntity<List<BorrowRequestResponseDTO>> getReceivedRequests(
+        Authentication authentication) {
+
+    String email = authentication.getName();
+
+    return ResponseEntity.ok(
+            borrowRequestService.getReceivedRequests(email)
+    );
+
+}
+
     // View all requests
     @GetMapping
     public ResponseEntity<List<BorrowRequestResponseDTO>> getAllRequests() {
@@ -90,6 +102,17 @@ public ResponseEntity<BorrowRequestResponseDTO> returnItem(
         @PathVariable Long id) {
     return ResponseEntity.ok(
             borrowRequestService.returnItem(id)
+    );
+}
+// View borrow history of logged-in user
+@GetMapping("/history")
+public ResponseEntity<List<BorrowRequestResponseDTO>> getBorrowHistory(
+        Authentication authentication) {
+
+    String email = authentication.getName();
+
+    return ResponseEntity.ok(
+            borrowRequestService.getBorrowHistory(email)
     );
 }
 }

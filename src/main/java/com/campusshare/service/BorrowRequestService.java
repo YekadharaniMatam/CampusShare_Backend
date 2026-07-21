@@ -18,7 +18,10 @@ public interface BorrowRequestService {
             String email
     );
 
-
+List<BorrowRequestResponseDTO> getBorrowHistory(
+        String email
+);
+List<BorrowRequestResponseDTO> getReceivedRequests(String ownerEmail);
     List<BorrowRequestResponseDTO> getAllRequests();
 
     BorrowRequestResponseDTO acceptRequest(Long requestId);

@@ -1,0 +1,209 @@
+.my-items-page{
+
+    padding:10px;
+
+}
+
+
+
+.page-header{
+
+    margin-bottom:30px;
+
+}
+
+
+
+.page-header h1{
+
+    font-size:32px;
+
+}
+
+
+
+.page-header p{
+
+    color:#64748b;
+
+}
+
+
+
+
+.my-items-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+}
+
+
+
+
+
+.my-item-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+
+
+.my-item-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+
+
+
+
+.my-item-image{
+
+    height:150px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:70px;
+
+    background:#eff6ff;
+
+}
+
+
+
+
+.my-item-content{
+
+    padding:22px;
+
+}
+
+
+
+
+.my-item-content h2{
+
+    color:#1e293b;
+
+}
+
+
+
+
+
+.category-tag{
+
+    display:inline-block;
+
+    margin:10px 0;
+
+    background:#dbeafe;
+
+    color:#1d4ed8;
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+}
+
+
+
+
+
+.condition{
+
+    margin-top:15px;
+
+    display:flex;
+
+    gap:8px;
+
+}
+
+
+
+
+.available-status,
+.borrowed-status{
+
+    margin-top:20px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:8px 15px;
+
+    width:max-content;
+
+    border-radius:20px;
+
+    font-weight:600;
+
+}
+
+
+
+.available-status{
+
+    background:#dcfce7;
+
+    color:#166534;
+
+}
+
+
+
+.borrowed-status{
+
+    background:#fee2e2;
+
+    color:#991b1b;
+
+}
+
+
+
+
+.empty-items{
+
+    text-align:center;
+
+    margin-top:80px;
+
+    color:#64748b;
+
+}
+
+
+
+.empty-items svg{
+
+    font-size:60px;
+
+}
